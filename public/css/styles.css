@@ -215,10 +215,6 @@ textarea:focus-visible {
   padding: 0.5em 1.1em;
 }
 
-.is-hidden {
-  display: none;
-}
-
 .site-header {
   position: sticky;
   top: 0;
@@ -1685,4 +1681,10 @@ textarea:focus-visible {
   .footer-col--brand {
     flex: auto;
   }
+}
+
+/* Utility class placed at the end so display: none overrides component flex/block rules without !important */
+.is-hidden,
+.status-banner.is-hidden {
+  display: none;
 }
