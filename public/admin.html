@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Internal studio producer dashboard for managing service packages and reviewing client project briefs.">
+  <title>Producer Admin Panel — Steppe Frame Studio</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="js/common.js" defer></script>
+  <script src="js/admin.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__mark">24FPS</span>
+        <span>Steppe Frame Admin</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Admin navigation">
+        <ul class="nav-list list-reset">
+          <li><a class="nav-link" href="index.html">Back to Public Site</a></li>
+          <li><a class="nav-link" href="services.html">View Services Page</a></li>
+          <li><a class="nav-link" href="booking.html">View Booking Form</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span id="theme-text" class="theme-toggle__text">Dark mode</span>
+        </button>
+
+        <button id="burger-btn" class="burger-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Block 1: Visitor project brief submissions loaded from PostgreSQL -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Internal Studio Dashboard</p>
+          <h1>Producer Admin Panel</h1>
+          <p class="lead">
+            Review incoming client shoot briefs from PostgreSQL, publish new production or
+            post-production packages, and remove outdated service cards.
+          </p>
+        </div>
+
+        <div class="admin-header-bar">
+          <div>
+            <h2>1. Visitor Project Briefs</h2>
+            <p id="bookings-count-text" aria-live="polite">Loading submissions...</p>
+          </div>
+          <button id="refresh-bookings-btn" class="button button--outline button--small" type="button">
+            Refresh Briefs
+          </button>
+        </div>
+
+        <div id="bookings-loading" class="status-banner" role="status">
+          <p>Loading client submissions from database...</p>
+        </div>
+
+        <div id="bookings-error" class="status-banner status-banner--error is-hidden" role="alert">
+          <p id="bookings-error-text">Could not load submissions.</p>
+        </div>
+
+        <div id="bookings-empty" class="empty-state is-hidden">
+          <h3>No client briefs yet</h3>
+          <p>Submissions sent through the public booking form will appear here automatically.</p>
+        </div>
+
+        <div id="bookings-list" class="submission-list"></div>
+      </div>
+    </section>
+
+    <!-- Blocks 2 & 3: Add a new service card + Delete existing service cards -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="admin-split">
+
+          <!-- Block 2: Add new service card form -->
+          <div class="admin-form-card">
+            <h2>2. Add a Service Card</h2>
+            <p class="lead">New cards save directly to PostgreSQL and appear on the public Services page.</p>
+
+            <form id="add-service-form" novalidate>
+              <div class="form-group">
+                <label class="control-label" for="svc-name">Service Title *</label>
+                <input
+                  id="svc-name"
+                  class="text-input"
+                  name="name"
+                  type="text"
+                  placeholder="e.g. Anamorphic Lens & Steadicam Crew"
+                  required
+                >
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="control-label" for="svc-category">Department *</label>
+                  <select id="svc-category" class="select-input" name="category" required>
+                    <option value="production">Production</option>
+                    <option value="post">Post-Production</option>
+                    <option value="sound">Sound &amp; Mastering</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="control-label" for="svc-price">Rate in KZT *</label>
+                  <input
+                    id="svc-price"
+                    class="text-input"
+                    name="price"
+                    type="number"
+                    min="1"
+                    placeholder="e.g. 340000"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="control-label" for="svc-turnaround">Turnaround / Unit *</label>
+                  <input
+                    id="svc-turnaround"
+                    class="text-input"
+                    name="turnaround"
+                    type="text"
+                    placeholder="e.g. Per shoot day"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label class="control-label" for="svc-image">Card Illustration</label>
+                  <select id="svc-image" class="select-input" name="image">
+                    <option value="images/service-commercial.svg">ARRI Commercial Rig</option>
+                    <option value="images/service-grading.svg">HDR Color Suite</option>
+                    <option value="images/service-vfx.svg">CGI &amp; VFX Nodes</option>
+                    <option value="images/service-sound.svg">Dolby Atmos Console</option>
+                    <option value="images/service-drone.svg">Cinema Drone Unit</option>
+                    <option value="images/service-stage.svg">Cyclorama Soundstage</option>
+                    <option value="images/service-editing.svg">Editing Timeline</option>
+                    <option value="images/service-3d.svg">3D Motion Graphics</option>
+                    <option value="images/service-dcp.svg">4K Cinema DCP</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="control-label" for="svc-desc">Service Description *</label>
+                <textarea
+                  id="svc-desc"
+                  class="textarea-input"
+                  name="description"
+                  rows="3"
+                  placeholder="Describe crew, equipment, or deliverables (at least 10 characters)..."
+                  required
+                ></textarea>
+              </div>
+
+              <button id="add-service-btn" class="button" type="submit">Publish Service Card</button>
+
+              <div id="add-service-error" class="error-box is-hidden" role="alert"></div>
+              <div id="add-service-success" class="success-box is-hidden" role="status"></div>
+            </form>
+          </div>
+
+          <!-- Block 3: Current service cards list with Delete buttons -->
+          <div class="admin-services-panel">
+            <div class="admin-header-bar">
+              <div>
+                <h2>3. Manage Service Cards</h2>
+                <p id="admin-services-count" aria-live="polite">Loading services...</p>
+              </div>
+            </div>
+
+            <div id="admin-services-loading" class="status-banner" role="status">
+              <p>Loading service catalog...</p>
+            </div>
+
+            <div id="admin-services-error" class="status-banner status-banner--error is-hidden" role="alert">
+              <p id="admin-services-error-text">Could not load services.</p>
+            </div>
+
+            <div id="admin-services-list" class="admin-list"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 Steppe Frame Studio &mdash; Internal Producer Admin Panel</p>
+        <p><a href="index.html">Return to Public Website</a></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
