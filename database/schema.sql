@@ -1,3 +1,4 @@
+-- Enforces NOT NULL and CHECK constraints on services and bookings tables
 -- Steppe Frame Studio — PostgreSQL Schema (Owner: Lev)
 -- Rebuilds both tables from scratch
 
