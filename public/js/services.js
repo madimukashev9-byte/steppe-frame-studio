@@ -1,3 +1,4 @@
+// Services catalog: async/await fetch from GET /api/services, search, filter, and sort
 function formatKztPrice(amount) {
   return `${Number(amount).toLocaleString("ru-RU")} ₸`;
 }
