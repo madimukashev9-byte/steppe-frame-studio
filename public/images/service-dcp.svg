@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <rect width="480" height="280" fill="#141622"/>
+  <!-- Cinema screen + projector beam -->
+  <rect x="180" y="48" width="250" height="145" rx="6" fill="#0f172a" stroke="#f59e0b" stroke-width="2.5"/>
+  <polygon points="68,120 180,54 180,186" fill="#fbbf24" opacity="0.24"/>
+  <rect x="34" y="102" width="40" height="36" rx="5" fill="#475569" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="225" y="128" fill="#f8fafc" font-family="monospace" font-size="18" font-weight="bold">4K DCI DCP</text>
+  <text x="28" y="254" fill="#e2e8f0" font-family="monospace" font-size="12">THEATRICAL DCP MASTERING &amp; QC</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#0b101b"/>
+  <!-- Curved LED Volume Wall -->
+  <path d="M90 85 Q400 45 710 85 V325 Q400 290 90 325 Z" fill="#172554" stroke="#38bdf8" stroke-width="3"/>
+  <circle cx="400" cy="195" r="78" fill="#f59e0b" opacity="0.32"/>
+  <circle cx="400" cy="195" r="46" fill="#38bdf8" opacity="0.4"/>
+  <!-- Foreground silhouette crew -->
+  <rect x="365" y="310" width="70" height="90" rx="8" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+  <text x="36" y="46" fill="#7dd3fc" font-family="monospace" font-size="15">BTS 03 // STAGE A LED VIRTUAL PRODUCTION VOLUME — SCI-FI SET</text>
+</svg>

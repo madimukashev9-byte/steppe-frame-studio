@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <rect width="480" height="280" fill="#151b26"/>
+  <!-- Non-linear editing timeline tracks -->
+  <rect x="44" y="64" width="140" height="26" rx="4" fill="#3b82f6"/>
+  <rect x="192" y="64" width="96" height="26" rx="4" fill="#60a5fa"/>
+  <rect x="296" y="64" width="136" height="26" rx="4" fill="#2563eb"/>
+  <rect x="44" y="102" width="210" height="26" rx="4" fill="#f59e0b"/>
+  <rect x="262" y="102" width="170" height="26" rx="4" fill="#d97706"/>
+  <rect x="44" y="140" width="388" height="22" rx="4" fill="#10b981" opacity="0.8"/>
+  <rect x="44" y="170" width="388" height="22" rx="4" fill="#059669" opacity="0.8"/>
+  <!-- Playhead -->
+  <line x1="226" y1="42" x2="226" y2="214" stroke="#ef4444" stroke-width="3"/>
+  <polygon points="218,42 234,42 226,54" fill="#ef4444"/>
+  <text x="28" y="254" fill="#cbd5e1" font-family="monospace" font-size="12">OFFLINE &amp; NARRATIVE FILM EDITING</text>
+</svg>

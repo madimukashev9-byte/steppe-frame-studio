@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <rect width="480" height="280" fill="#0f241d"/>
+  <!-- Green screen tracking markers -->
+  <g stroke="#34d399" stroke-width="2">
+    <path d="M70 60 H86 M78 52 V68"/>
+    <path d="M400 60 H416 M408 52 V68"/>
+    <path d="M70 210 H86 M78 202 V218"/>
+    <path d="M400 210 H416 M408 202 V218"/>
+  </g>
+  <!-- Wireframe 3D octahedron -->
+  <polygon points="240,48 320,135 240,222 160,135" fill="#10b981" fill-opacity="0.15" stroke="#6ee7b7" stroke-width="2.5"/>
+  <line x1="160" y1="135" x2="320" y2="135" stroke="#6ee7b7" stroke-width="1.8" stroke-dasharray="5,5"/>
+  <line x1="240" y1="48" x2="240" y2="222" stroke="#f59e0b" stroke-width="2"/>
+  <text x="28" y="258" fill="#a7f3d0" font-family="monospace" font-size="12">VFX COMPOSITING &amp; CHROMA KEY</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <rect width="480" height="280" fill="#17192b"/>
+  <!-- Isometric 3D cube -->
+  <polygon points="240,46 326,94 240,142 154,94" fill="#f59e0b" opacity="0.85"/>
+  <polygon points="154,94 240,142 240,224 154,176" fill="#3b82f6" opacity="0.65"/>
+  <polygon points="326,94 240,142 240,224 326,176" fill="#1e293b" stroke="#93c5fd" stroke-width="2"/>
+  <text x="28" y="256" fill="#c7d2fe" font-family="monospace" font-size="12">3D CGI &amp; TITLE MOTION DESIGN</text>
+</svg>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse 10 film production, CGI VFX, HDR color grading, and Dolby Atmos sound services at Steppe Frame Studio.">
+  <title>Services Catalog — Steppe Frame Studio</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="js/common.js" defer></script>
+  <script src="js/services.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__mark">24FPS</span>
+        <span>Steppe Frame</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul class="nav-list list-reset">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="services.html" aria-current="page">Services</a></li>
+          <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li><a class="nav-link" href="pricing.html">Pricing &amp; FAQ</a></li>
+          <li><a class="nav-link" href="booking.html">Book a Shoot</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span id="theme-text" class="theme-toggle__text">Dark mode</span>
+        </button>
+
+        <button id="burger-btn" class="burger-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+ 
+  <main>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Production &amp; Finishing Catalog</p>
+          <h1>Studio Departments &amp; Daily Crew Packages</h1>
+          <p class="lead">
+            Filter by department, search for specific equipment or workflows, and sort packages
+            by rate or name. Every crew and post-production suite is staffed in-house.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="search-box">
+            <label class="control-label" for="service-search">Search services or gear</label>
+            <input
+              id="service-search"
+              class="text-input"
+              name="serviceSearch"
+              type="search"
+              placeholder="e.g. ARRI, Dolby, Drone, VFX..."
+            >
+          </div>
+
+          <div>
+            <span class="control-label">Department filter</span>
+            <div class="filter-group" role="group" aria-label="Filter services by department">
+              <button id="filter-all-btn" class="filter-btn active" type="button" data-category="all">All</button>
+              <button class="filter-btn" type="button" data-category="production">Production</button>
+              <button class="filter-btn" type="button" data-category="post">Post-Production</button>
+              <button class="filter-btn" type="button" data-category="sound">Sound &amp; Mastering</button>
+            </div>
+          </div>
+
+          <div class="sort-box">
+            <label class="control-label" for="service-sort">Sort packages</label>
+            <select id="service-sort" class="select-input" name="serviceSort">
+              <option value="default">Featured order</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+              <option value="name-desc">Name: Z to A</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="services-count" class="catalog-count" aria-live="polite"></p>
+
+        <div id="services-loading" class="status-banner" role="status">
+          <p>Loading studio services...</p>
+        </div>
+
+        <div id="services-error" class="status-banner status-banner--error is-hidden" role="alert">
+          <p id="services-error-text">Could not load services from the server.</p>
+          <button id="services-retry" class="button button--small" type="button">Try Again</button>
+        </div>
+
+        <div id="services-list" class="services-list"></div>
+
+        <div id="services-empty" class="empty-state is-hidden" role="status">
+          <h2>No matching services found</h2>
+          <p>Try clearing the search box or switching the department filter back to "All".</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Technical Specifications</p>
+          <h2>Camera Acquisition &amp; Deliverable Standards</h2>
+          <p class="lead">
+            Every production adheres to international broadcast, streaming, and theatrical cinema specs.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="specs-table">
+            <caption>In-house camera sensors, codecs, and mastering formats (2026 pipeline)</caption>
+            <thead>
+              <tr>
+                <th scope="col">System / Suite</th>
+                <th scope="col">Native Resolution</th>
+                <th scope="col">Recording Codec / Color</th>
+                <th scope="col">Primary Application</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">ARRI Alexa Mini LF</th>
+                <td>4.5K Open Gate</td>
+                <td>ARRIRAW 16-bit LogC3</td>
+                <td>TV Commercials &amp; Narrative Cinema</td>
+              </tr>
+              <tr>
+                <th scope="row">RED V-Raptor VV</th>
+                <td>8K VistaVision</td>
+                <td>REDCODE RAW HQ (120 fps)</td>
+                <td>High-Speed Action &amp; VFX Plates</td>
+              </tr>
+              <tr>
+                <th scope="row">DaVinci HDR Theater</th>
+                <td>4K UHD / DCI 4096</td>
+                <td>ACEScct / Dolby Vision P3-D65</td>
+                <td>Streaming Originals &amp; Cinema Masters</td>
+              </tr>
+              <tr>
+                <th scope="row">Atmos Mix Stage</th>
+                <td>24-bit / 96 kHz</td>
+                <td>Dolby Atmos 7.1.4 ADM BWF</td>
+                <td>Theatrical DCP &amp; Spatial Broadcast</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="4">All camera packages include LTO-9 archival backup and dual-RAID on-set DIT offloading.</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <blockquote class="director-quote">
+          <p>
+            &ldquo;Shooting in 16-bit RAW is only half the craft &mdash; preserving dynamic range through
+            ACES color management and theatrical projection QC is what makes an image feel like cinema.&rdquo;
+          </p>
+          <footer>&mdash; <cite>Arman Suleimenov, Head of Cinematography &amp; Senior Colorist</cite></footer>
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__columns">
+        <div class="footer-col footer-col--brand">
+          <h2>Steppe Frame Studio</h2>
+          <p>Full-cycle commercial, documentary, and narrative film production &amp; post-production studio based in Almaty.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul class="footer-links list-reset">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services Catalog</a></li>
+            <li><a href="portfolio.html">Portfolio &amp; Reel</a></li>
+            <li><a href="pricing.html">Pricing &amp; Calculator</a></li>
+            <li><a href="booking.html">Book a Shoot</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Studio Contacts</h3>
+          <ul class="footer-links list-reset">
+            <li>Al-Farabi Ave 77/8, Almaty</li>
+            <li><a href="tel:+77273554020">+7 (727) 355-40-20</a></li>
+            <li><a href="mailto:hello@steppeframe.kz">hello@steppeframe.kz</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow Our Reel</h3>
+          <ul class="footer-links footer-social list-reset">
+            <li><a href="https://vimeo.com" target="_blank" rel="noopener">Vimeo Showreels</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube Behind the Scenes</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram Backstage</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 Steppe Frame Studio. All rights reserved.</p>
+        <p>CSS 2001 Team Project &mdash; Nurasyl, Sergey, Lev, Aliya, Madi</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

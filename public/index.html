@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Steppe Frame Studio — full-cycle film production and post-production house in Almaty, Kazakhstan.">
+  <title>Steppe Frame Studio — Film Production &amp; Post-Production</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="js/common.js" defer></script>
+  <script src="js/home.js" defer></script>
+</head>
+<body>
+
+ 
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__mark">24FPS</span>
+        <span>Steppe Frame</span>
+      </a>
+
+      <!-- Main navigation (mobile burger toggle in js/common.js) -->
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul class="nav-list list-reset">
+          <li><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li><a class="nav-link" href="pricing.html">Pricing &amp; FAQ</a></li>
+          <li><a class="nav-link" href="booking.html">Book a Shoot</a></li>
+        </ul>
+      </nav>
+
+      <!-- Theme switcher and mobile burger button -->
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span id="theme-text" class="theme-toggle__text">Dark mode</span>
+        </button>
+
+        <button id="burger-btn" class="burger-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+ 
+  <main>
+
+    <section class="hero-section">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="eyebrow">Almaty Film &amp; Post-Production House</p>
+          <h1>Cinema-Grade Production From Storyboard to Theatrical Master</h1>
+          <p class="lead">
+            Steppe Frame Studio unites live-action camera crews, a 600 m&sup2; soundstage,
+            DaVinci HDR colorists, VFX artists, and Dolby Atmos mixers under one roof.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button" href="booking.html">Submit Project Brief</a>
+            <a class="button button--outline" href="services.html">Explore 10 Services</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <strong class="hero-metric__num">140+</strong>
+              <span class="hero-metric__label">Commercials &amp; Films</span>
+            </div>
+            <div>
+              <strong class="hero-metric__num">600 m&sup2;</strong>
+              <span class="hero-metric__label">Acoustic Stage A</span>
+            </div>
+            <div>
+              <strong class="hero-metric__num">4K DCI</strong>
+              <span class="hero-metric__label">HDR &amp; Atmos Finishing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <img
+            class="hero-showcase__img"
+            src="images/hero-cinema-set.svg"
+            alt="Cinema camera on tripod with studio lighting rig and clapperboard"
+            width="640"
+            height="420"
+          >
+          <div class="premiere-box">
+            <p id="cd-status" class="premiere-box__title">
+              Countdown to Annual Showreel &amp; Indie Pitch (<time datetime="2027-05-15">15 May</time>)
+            </p>
+            <div class="countdown-row" aria-live="polite">
+              <div class="countdown-cell">
+                <span id="cd-days" class="countdown-cell__value">00</span>
+                <span class="countdown-cell__unit">Days</span>
+              </div>
+              <div class="countdown-cell">
+                <span id="cd-hours" class="countdown-cell__value">00</span>
+                <span class="countdown-cell__unit">Hours</span>
+              </div>
+              <div class="countdown-cell">
+                <span id="cd-minutes" class="countdown-cell__value">00</span>
+                <span class="countdown-cell__unit">Minutes</span>
+              </div>
+              <div class="countdown-cell">
+                <span id="cd-seconds" class="countdown-cell__value">00</span>
+                <span class="countdown-cell__unit">Seconds</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section">
+      <div class="container pipeline-layout">
+        <div class="pipeline-intro">
+          <p class="eyebrow">End-to-End Workflow</p>
+          <h2>Four Stages Under One Studio Roof</h2>
+          <p class="lead">
+            No hand-off chaos between separate vendors. Your footage moves directly from set
+            storage into our fiber-connected editing, VFX, and grading suites.
+          </p>
+          <a class="button button--outline button--small" href="pricing.html">Estimate Your Shoot</a>
+        </div>
+
+        <ol class="pipeline-steps list-reset">
+          <li class="pipeline-step">
+            <span class="pipeline-step__num">01</span>
+            <div class="pipeline-step__body">
+              <h3>Pre-Production &amp; Scouting</h3>
+              <p>Script breakdown, storyboard animatics, casting in Almaty, and mountain location permits.</p>
+            </div>
+            <ul class="tag-list list-reset">
+              <li class="tag-pill">Storyboards</li>
+              <li class="tag-pill">Casting</li>
+              <li class="tag-pill">Permits</li>
+            </ul>
+          </li>
+
+          <li class="pipeline-step">
+            <span class="pipeline-step__num">02</span>
+            <div class="pipeline-step__body">
+              <h3>Principal Photography</h3>
+              <p>ARRI &amp; RED camera packages, gaffer lighting trucks, heavy-lift drones, and Stage A filming.</p>
+            </div>
+            <ul class="tag-list list-reset">
+              <li class="tag-pill">ARRI RAW</li>
+              <li class="tag-pill">Anamorphic</li>
+              <li class="tag-pill">LED Wall</li>
+            </ul>
+          </li>
+
+          <li class="pipeline-step">
+            <span class="pipeline-step__num">03</span>
+            <div class="pipeline-step__body">
+              <h3>Offline Cut &amp; CGI / VFX</h3>
+              <p>Narrative assembly, 3D tracking, set extensions, clean-up, and custom title design.</p>
+            </div>
+            <ul class="tag-list list-reset">
+              <li class="tag-pill">Avid / Premiere</li>
+              <li class="tag-pill">Nuke VFX</li>
+              <li class="tag-pill">3D CGI</li>
+            </ul>
+          </li>
+
+          <li class="pipeline-step">
+            <span class="pipeline-step__num">04</span>
+            <div class="pipeline-step__body">
+              <h3>HDR Color &amp; Dolby Mastering</h3>
+              <p>Calibrated 10-bit color grading, spatial 7.1.4 sound mix, and encrypted cinema DCP delivery.</p>
+            </div>
+            <ul class="tag-list list-reset">
+              <li class="tag-pill">DaVinci HDR</li>
+              <li class="tag-pill">Dolby Atmos</li>
+              <li class="tag-pill">4K DCP</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__columns">
+        <div class="footer-col footer-col--brand">
+          <h2>Steppe Frame Studio</h2>
+          <p>Full-cycle commercial, documentary, and narrative film production &amp; post-production studio based in Almaty.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul class="footer-links list-reset">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services Catalog</a></li>
+            <li><a href="portfolio.html">Portfolio &amp; Reel</a></li>
+            <li><a href="pricing.html">Pricing &amp; Calculator</a></li>
+            <li><a href="booking.html">Book a Shoot</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Studio Contacts</h3>
+          <ul class="footer-links list-reset">
+            <li>Al-Farabi Ave 77/8, Almaty</li>
+            <li><a href="tel:+77273554020">+7 (727) 355-40-20</a></li>
+            <li><a href="mailto:hello@steppeframe.kz">hello@steppeframe.kz</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow Our Reel</h3>
+          <ul class="footer-links footer-social list-reset">
+            <li><a href="https://vimeo.com" target="_blank" rel="noopener">Vimeo Showreels</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube Behind the Scenes</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram Backstage</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 Steppe Frame Studio. All rights reserved.</p>
+        <p>CSS 2001 Team Project &mdash; Nurasyl, Sergey, Lev, Aliya, Madi</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

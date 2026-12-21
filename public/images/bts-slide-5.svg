@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#161224"/>
+  <!-- Acoustic wall panels & sound console -->
+  <g fill="#f59e0b" opacity="0.85">
+    <rect x="140" y="170" width="22" height="110" rx="5"/>
+    <rect x="182" y="120" width="22" height="160" rx="5"/>
+    <rect x="224" y="90" width="22" height="190" rx="5"/>
+    <rect x="266" y="145" width="22" height="135" rx="5"/>
+    <rect x="308" y="80" width="22" height="200" rx="5" fill="#38bdf8"/>
+    <rect x="350" y="130" width="22" height="150" rx="5"/>
+    <rect x="392" y="105" width="22" height="175" rx="5"/>
+    <rect x="434" y="155" width="22" height="125" rx="5"/>
+    <rect x="476" y="95" width="22" height="185" rx="5" fill="#fb7185"/>
+    <rect x="518" y="140" width="22" height="140" rx="5"/>
+    <rect x="560" y="165" width="22" height="115" rx="5"/>
+    <rect x="602" y="190" width="22" height="90" rx="5"/>
+  </g>
+  <rect x="120" y="325" width="560" height="68" rx="10" fill="#252038" stroke="#94a3b8" stroke-width="2"/>
+  <text x="36" y="46" fill="#c4b5fd" font-family="monospace" font-size="15">BTS 05 // DOLBY ATMOS FOLEY &amp; ORCHESTRAL MIXING STAGE</text>
+</svg>

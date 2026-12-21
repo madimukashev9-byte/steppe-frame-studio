@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <rect width="480" height="280" fill="#1c212b"/>
+  <!-- White infinity cyclorama cove -->
+  <path d="M70 52 V175 Q70 212 112 212 H368 Q410 212 410 175 V52" fill="#e2e8f0" opacity="0.92"/>
+  <!-- Overhead lighting truss -->
+  <line x1="50" y1="42" x2="430" y2="42" stroke="#f59e0b" stroke-width="5"/>
+  <polygon points="135,42 155,42 168,72 122,72" fill="#334155"/>
+  <polygon points="230,42 250,42 263,72 217,72" fill="#334155"/>
+  <polygon points="325,42 345,42 358,72 312,72" fill="#334155"/>
+  <text x="28" y="256" fill="#f1f5f9" font-family="monospace" font-size="12">600 M2 CYCLORAMA SOUNDSTAGE</text>
+</svg>

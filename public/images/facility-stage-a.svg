@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320">
+  <rect width="560" height="320" rx="12" fill="#161e2e"/>
+  <path d="M60 65 V215 Q60 255 105 255 H455 Q500 255 500 215 V65" fill="#e2e8f0"/>
+  <line x1="40" y1="48" x2="520" y2="48" stroke="#f59e0b" stroke-width="6"/>
+  <rect x="215" y="155" width="130" height="68" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="235" y="194" fill="#fbbf24" font-family="monospace" font-size="14">STAGE A 600m2</text>
+  <text x="32" y="294" fill="#cbd5e1" font-family="monospace" font-size="12">ALMATY SOUNDPROOF PAVILION // 120 kW LIGHTING GRID</text>
+</svg>

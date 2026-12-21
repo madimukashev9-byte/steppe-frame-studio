@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculate your film shoot and post-production estimate live and read answers to common studio questions.">
+  <title>Pricing Calculator &amp; FAQ — Steppe Frame Studio</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="js/common.js" defer></script>
+  <script src="js/pricing.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__mark">24FPS</span>
+        <span>Steppe Frame</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul class="nav-list list-reset">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li><a class="nav-link active" href="pricing.html" aria-current="page">Pricing &amp; FAQ</a></li>
+          <li><a class="nav-link" href="booking.html">Book a Shoot</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span id="theme-text" class="theme-toggle__text">Dark mode</span>
+        </button>
+
+        <button id="burger-btn" class="burger-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Transparent Rates</p>
+          <h1>Interactive Production Budget Estimator</h1>
+          <p class="lead">
+            Configure your camera crew tier, number of shooting days, and post-production modules
+            to see an instant KZT estimate before submitting a formal brief.
+          </p>
+        </div>
+
+        <div class="calc-layout">
+          <form id="calc-form" class="calc-form-panel">
+            <!-- 1. Crew tier select -->
+            <div class="calc-field">
+              <label class="control-label" for="calc-tier">1. Camera &amp; Crew Tier</label>
+              <select id="calc-tier" class="select-input" name="tier">
+                <option value="indie">Indie / Music Video Unit (450 000 &#8376; / day)</option>
+                <option value="commercial" selected>Commercial ARRI Alexa Unit (850 000 &#8376; / day)</option>
+                <option value="cinema">Feature Cinema Anamorphic Unit (1 350 000 &#8376; / day)</option>
+              </select>
+            </div>
+
+            <div class="calc-field">
+              <div class="calc-days-header">
+                <label class="control-label" for="calc-days">2. Number of Principal Shoot Days</label>
+                <strong id="calc-days-output">2 shoot days</strong>
+              </div>
+              <input
+                id="calc-days"
+                class="range-input"
+                name="days"
+                type="range"
+                min="1"
+                max="10"
+                step="1"
+                value="2"
+              >
+            </div>
+
+            <div class="calc-field">
+              <span class="control-label">3. Post-Production &amp; Specialty Add-ons</span>
+              <div class="addon-checks">
+                <label class="addon-option">
+                  <input class="calc-addon" type="checkbox" name="addonGrading" data-cost="220000" checked>
+                  <span>HDR Color Grading (+220 000 &#8376;)</span>
+                </label>
+
+                <label class="addon-option">
+                  <input class="calc-addon" type="checkbox" name="addonVfx" data-cost="420000">
+                  <span>CGI &amp; VFX Package (+420 000 &#8376;)</span>
+                </label>
+
+                <label class="addon-option">
+                  <input class="calc-addon" type="checkbox" name="addonSound" data-cost="260000" checked>
+                  <span>Dolby Atmos Mix (+260 000 &#8376;)</span>
+                </label>
+
+                <label class="addon-option">
+                  <input class="calc-addon" type="checkbox" name="addonDrone" data-cost="310000">
+                  <span>Heavy-Lift Drone (+310 000 &#8376;)</span>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <span class="control-label">4. Finishing Turnaround Speed</span>
+              <div class="radio-strip">
+                <label class="radio-pill">
+                  <input type="radio" name="turnaround" value="standard" checked>
+                  <span>Standard (10&ndash;14 days, +0%)</span>
+                </label>
+
+                <label class="radio-pill">
+                  <input type="radio" name="turnaround" value="rush">
+                  <span>48h Express Finishing (+20%)</span>
+                </label>
+              </div>
+            </div>
+          </form>
+
+          <aside class="calc-receipt" aria-label="Live cost summary">
+            <p class="eyebrow">Live Breakdown</p>
+            <h2>Estimated Project Total</h2>
+
+            <div class="receipt-lines">
+              <div class="receipt-line">
+                <span>Crew &times; Shoot Days:</span>
+                <strong id="receipt-base">1 700 000 &#8376;</strong>
+              </div>
+              <div class="receipt-line">
+                <span>Post &amp; Specialty Add-ons:</span>
+                <strong id="receipt-addons">480 000 &#8376;</strong>
+              </div>
+              <div class="receipt-line">
+                <span>Express Turnaround Fee:</span>
+                <strong id="receipt-rush">0 &#8376;</strong>
+              </div>
+            </div>
+
+            <div class="receipt-total">
+              <span>Total Estimate:</span>
+              <span id="receipt-total" class="receipt-total__sum" aria-live="polite">2 180 000 &#8376;</span>
+            </div>
+
+            <p>Includes camera insurance, studio RAID backup, and two rounds of client review in our grading theater.</p>
+            <a class="button" href="booking.html">Lock Dates With Producer</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="faq-container">
+          <div class="section-header">
+            <p class="eyebrow">Producer Q&amp;A</p>
+            <h2>Frequently Asked Questions</h2>
+            <p class="lead">
+              Click any question below to read how rights, raw footage, weather backups, and remote grading sessions work.
+            </p>
+          </div>
+
+          <div class="accordion-stack">
+            <div class="accordion-item open">
+              <button class="accordion-trigger" type="button" aria-expanded="true">
+                <span>Can we book post-production only if we filmed elsewhere?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <p>
+                  Yes. More than 40% of our grading, VFX, and Dolby Atmos clients send us RAW camera drives
+                  or cloud proxies filmed in Europe, Central Asia, or the Gulf. We conform XML/AAF timelines in-house.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false">
+                <span>How do remote live color grading sessions work?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <p>
+                  We stream a hardware-calibrated 10-bit 4:4:4 feed directly from DaVinci Resolve to your laptop
+                  or iPad Pro with sub-second latency, while you talk live with our senior colorist.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false">
+                <span>Do you handle filming permits in Almaty and national parks?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <p>
+                  Our location managers secure municipal street closures, police escorts for tracking vehicles,
+                  and official drone flight clearances in Charyn Canyon, Kolsai Lakes, and Ile-Alatau Park.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false">
+                <span>Who owns the RAW camera footage after final delivery?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <p>
+                  Upon final settlement, full master and RAW archival rights transfer to the client. We also keep
+                  a complimentary LTO-9 tape backup in our Almaty vault for 24 months.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false">
+                <span>What happens if mountain weather delays an exterior shoot?</span>
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <p>
+                  Every exterior production schedule includes a standby weather cover set inside our 600 m&sup2; Stage A
+                  pavilion so your crew day is never wasted.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__columns">
+        <div class="footer-col footer-col--brand">
+          <h2>Steppe Frame Studio</h2>
+          <p>Full-cycle commercial, documentary, and narrative film production &amp; post-production studio based in Almaty.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul class="footer-links list-reset">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services Catalog</a></li>
+            <li><a href="portfolio.html">Portfolio &amp; Reel</a></li>
+            <li><a href="pricing.html">Pricing &amp; Calculator</a></li>
+            <li><a href="booking.html">Book a Shoot</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Studio Contacts</h3>
+          <ul class="footer-links list-reset">
+            <li>Al-Farabi Ave 77/8, Almaty</li>
+            <li><a href="tel:+77273554020">+7 (727) 355-40-20</a></li>
+            <li><a href="mailto:hello@steppeframe.kz">hello@steppeframe.kz</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow Our Reel</h3>
+          <ul class="footer-links footer-social list-reset">
+            <li><a href="https://vimeo.com" target="_blank" rel="noopener">Vimeo Showreels</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube Behind the Scenes</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram Backstage</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 Steppe Frame Studio. All rights reserved.</p>
+        <p>CSS 2001 Team Project &mdash; Nurasyl, Sergey, Lev, Aliya, Madi</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

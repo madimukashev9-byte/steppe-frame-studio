@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#11131c"/>
+  <!-- Big projection screen -->
+  <rect x="140" y="72" width="520" height="220" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="2.5"/>
+  <path d="M165 255 Q290 110 410 210 T635 125" stroke="#fbbf24" stroke-width="4" fill="none"/>
+  <path d="M165 268 Q310 155 430 235 T635 170" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <!-- Grading console desk -->
+  <rect x="190" y="335" width="420" height="58" rx="10" fill="#273043" stroke="#64748b" stroke-width="2"/>
+  <circle cx="290" cy="364" r="18" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="400" cy="364" r="18" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
+  <circle cx="510" cy="364" r="18" fill="#0f172a" stroke="#f43f5e" stroke-width="2"/>
+  <text x="36" y="46" fill="#fbbf24" font-family="monospace" font-size="15">BTS 04 // DAVINCI HDR THEATRICAL COLOR GRADING SUITE</text>
+</svg>

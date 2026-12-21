@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#1f293d"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.72" cy="0.24" r="0.55">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="420" rx="16" fill="url(#bg)"/>
+  <rect width="640" height="420" rx="16" fill="url(#spot)"/>
+  <!-- Viewfinder frame corners -->
+  <path d="M28 52 V28 H52 M588 28 H612 V52 M28 368 V392 H52 M588 392 H612 V368" stroke="#f59e0b" stroke-width="2.5" fill="none" opacity="0.8"/>
+  <circle cx="56" cy="42" r="6" fill="#ef4444"/>
+  <text x="70" y="47" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">REC  01:14:22:09  4.6K RAW</text>
+  <!-- Studio key light stand -->
+  <line x1="490" y1="115" x2="545" y2="365" stroke="#64748b" stroke-width="5"/>
+  <line x1="490" y1="260" x2="445" y2="365" stroke="#64748b" stroke-width="4"/>
+  <polygon points="450,82 522,62 536,128 464,142" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+  <polygon points="450,82 464,142 220,250 185,155" fill="#fbbf24" opacity="0.14"/>
+  <!-- Cinema Camera on Tripod -->
+  <line x1="250" y1="250" x2="195" y2="380" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+  <line x1="250" y1="250" x2="255" y2="385" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+  <line x1="250" y1="250" x2="315" y2="380" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+  <!-- Camera Body -->
+  <rect x="188" y="178" width="126" height="72" rx="8" fill="#1e293b" stroke="#cbd5e1" stroke-width="2.5"/>
+  <rect x="204" y="192" width="52" height="28" rx="4" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="212" y="210" fill="#fbbf24" font-family="monospace" font-size="11">24 FPS</text>
+  <!-- Matte box & lens -->
+  <rect x="314" y="190" width="32" height="48" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+  <polygon points="346,184 384,172 384,256 346,244" fill="#0f172a" stroke="#f59e0b" stroke-width="2.5"/>
+  <!-- Film magazine / top handle -->
+  <path d="M210 178 V156 H285 V178" stroke="#cbd5e1" stroke-width="5" fill="none" stroke-linejoin="round"/>
+  <circle cx="205" cy="144" r="22" fill="#334155" stroke="#94a3b8" stroke-width="2.5"/>
+  <circle cx="255" cy="140" r="26" fill="#334155" stroke="#94a3b8" stroke-width="2.5"/>
+  <!-- Clapperboard icon bottom right -->
+  <g transform="translate(425, 258)">
+    <rect x="0" y="22" width="120" height="78" rx="6" fill="#0f172a" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="0" y="4" width="120" height="18" rx="3" fill="#f59e0b"/>
+    <path d="M18 4 L32 22 M52 4 L66 22 M86 4 L100 22" stroke="#0f172a" stroke-width="6"/>
+    <text x="14" y="52" fill="#f8fafc" font-family="monospace" font-size="11">SCENE 14A / T3</text>
+    <text x="14" y="74" fill="#94a3b8" font-family="monospace" font-size="10">STEPPE FRAME</text>
+  </g>
+</svg>

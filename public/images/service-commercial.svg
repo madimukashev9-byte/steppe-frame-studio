@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <rect width="480" height="280" fill="#182030"/>
+  <circle cx="380" cy="70" r="95" fill="#f59e0b" opacity="0.16"/>
+  <rect x="110" y="96" width="150" height="88" rx="10" fill="#273449" stroke="#f59e0b" stroke-width="2.5"/>
+  <polygon points="260,112 320,90 320,190 260,168" fill="#0f172a" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="155" cy="72" r="24" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="212" cy="68" r="28" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="130" y="118" width="68" height="36" rx="4" fill="#0f172a"/>
+  <text x="140" y="141" fill="#fbbf24" font-family="monospace" font-size="13">ARRI 4K</text>
+  <text x="28" y="252" fill="#cbd5e1" font-family="monospace" font-size="12">COMMERCIAL PRODUCTION UNIT</text>
+</svg>

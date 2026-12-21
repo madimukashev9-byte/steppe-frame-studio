@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <rect width="480" height="280" fill="#141824"/>
+  <rect x="52" y="38" width="376" height="145" rx="8" fill="#0b0f17" stroke="#475569" stroke-width="2.5"/>
+  <!-- Color bars / waveform -->
+  <rect x="70" y="54" width="105" height="112" rx="4" fill="#1e293b"/>
+  <path d="M78 142 Q102 74 125 118 T166 82" stroke="#38bdf8" stroke-width="2.5" fill="none"/>
+  <path d="M78 150 Q108 98 132 132 T166 105" stroke="#f59e0b" stroke-width="2.5" fill="none"/>
+  <!-- Three color wheels -->
+  <circle cx="232" cy="110" r="34" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+  <circle cx="312" cy="110" r="34" fill="#1e293b" stroke="#f59e0b" stroke-width="3"/>
+  <circle cx="384" cy="110" r="28" fill="#1e293b" stroke="#f43f5e" stroke-width="3"/>
+  <circle cx="232" cy="110" r="6" fill="#e2e8f0"/>
+  <circle cx="316" cy="104" r="6" fill="#fbbf24"/>
+  <circle cx="380" cy="114" r="6" fill="#fb7185"/>
+  <rect x="120" y="206" width="240" height="34" rx="6" fill="#262f40" stroke="#64748b" stroke-width="1.5"/>
+  <text x="148" y="228" fill="#f8fafc" font-family="monospace" font-size="12">HDR 10-BIT COLOR SUITE</text>
+</svg>

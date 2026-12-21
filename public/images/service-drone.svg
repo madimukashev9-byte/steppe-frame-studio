@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <rect width="480" height="280" fill="#122230"/>
+  <!-- Mountain silhouette -->
+  <polygon points="0,280 110,165 210,235 335,140 480,245 480,280" fill="#1e3a4c"/>
+  <!-- Cinema Drone -->
+  <line x1="120" y1="92" x2="360" y2="92" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="120" cy="78" rx="44" ry="7" fill="#f59e0b" opacity="0.85"/>
+  <ellipse cx="360" cy="78" rx="44" ry="7" fill="#f59e0b" opacity="0.85"/>
+  <rect x="206" y="78" width="68" height="32" rx="8" fill="#0f172a" stroke="#e2e8f0" stroke-width="2"/>
+  <!-- Gimbal camera -->
+  <circle cx="240" cy="132" r="18" fill="#1e293b" stroke="#f59e0b" stroke-width="2.5"/>
+  <circle cx="240" cy="132" r="7" fill="#38bdf8"/>
+  <text x="28" y="256" fill="#bae6fd" font-family="monospace" font-size="12">HEAVY-LIFT AERIAL CINEMA DRONE</text>
+</svg>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore behind-the-scenes photography and full production case studies from Steppe Frame Studio.">
+  <title>Portfolio &amp; Case Studies — Steppe Frame Studio</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="js/common.js" defer></script>
+  <script src="js/portfolio.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__mark">24FPS</span>
+        <span>Steppe Frame</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul class="nav-list list-reset">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link active" href="portfolio.html" aria-current="page">Portfolio</a></li>
+          <li><a class="nav-link" href="pricing.html">Pricing &amp; FAQ</a></li>
+          <li><a class="nav-link" href="booking.html">Book a Shoot</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span id="theme-text" class="theme-toggle__text">Dark mode</span>
+        </button>
+
+        <button id="burger-btn" class="burger-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+ 
+  <main>
+
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Behind the Scenes</p>
+          <h1>On-Set Frames &amp; Finishing Suites</h1>
+          <p class="lead">
+            Use the arrow buttons, scene tabs below, or your keyboard Left and Right arrow keys
+            to step through our recent film sets and post-production rooms.
+          </p>
+        </div>
+
+        <div class="slider-stage">
+          <button id="slider-prev" class="slider-arrow" type="button" aria-label="Previous behind-the-scenes frame">
+            &#8592;
+          </button>
+
+          <figure class="slider-figure">
+            <img
+              id="slider-img"
+              class="slider-figure__img"
+              src="images/bts-slide-1.svg"
+              alt="Night rain street filming in Almaty with dolly track and neon lights"
+              width="800"
+              height="450"
+            >
+            <figcaption class="slider-figure__caption">
+              <div>
+                <h2 id="slider-title">Night Rain Commercial Set — Panfilov St., Almaty</h2>
+                <p id="slider-desc">Shot on ARRI Alexa Mini LF with rain towers, 18K HMI street backlights, and 24-foot dolly track.</p>
+              </div>
+              <span id="slider-counter" class="slider-counter">1 / 5</span>
+            </figcaption>
+          </figure>
+
+          <button id="slider-next" class="slider-arrow" type="button" aria-label="Next behind-the-scenes frame">
+            &#8594;
+          </button>
+        </div>
+
+        <div class="slider-thumbs" role="group" aria-label="Select behind-the-scenes slide">
+          <button class="slider-thumb active" type="button">01. Night Rain Set</button>
+          <button class="slider-thumb" type="button">02. Charyn Aerials</button>
+          <button class="slider-thumb" type="button">03. LED Volume</button>
+          <button class="slider-thumb" type="button">04. HDR Grading</button>
+          <button class="slider-thumb" type="button">05. Atmos Mixing</button>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Selected Works</p>
+          <h2>Production &amp; Post-Production Case Studies</h2>
+          <p class="lead">
+            Click any project below to inspect camera packages, director notes, VFX breakdown, and turnaround schedule.
+          </p>
+        </div>
+
+        <div class="cases-stack">
+          <article class="case-row">
+            <div class="case-row__media">
+              <img
+                src="images/bts-slide-1.svg"
+                alt="Night city commercial shoot with neon reflections on wet asphalt"
+                width="800"
+                height="450"
+                loading="lazy"
+              >
+            </div>
+            <div class="case-row__info">
+              <p class="eyebrow">TV &amp; Cinema Commercial</p>
+              <h3>Nomad Pulse &mdash; Electric SUV Launch</h3>
+              <p>
+                High-contrast night choreography across downtown Almaty combined with sunrise
+                mountain passes and seamless CGI weather transitions.
+              </p>
+              <ul class="case-meta-list list-reset">
+                <li><strong>Format:</strong> 4.5K Anamorphic</li>
+                <li><strong>Audio:</strong> 5.1 Cinema Mix</li>
+                <li><strong>Year:</strong> 2026</li>
+              </ul>
+              <button class="button open-case-btn" type="button" data-case="nomad-pulse">
+                View Case Details
+              </button>
+            </div>
+          </article>
+
+          <article class="case-row case-row--reverse">
+            <div class="case-row__media">
+              <img
+                src="images/bts-slide-2.svg"
+                alt="Aerial cinematography crew filming over red canyon cliffs at dawn"
+                width="800"
+                height="450"
+                loading="lazy"
+              >
+            </div>
+            <div class="case-row__info">
+              <p class="eyebrow">Feature Documentary</p>
+              <h3>Echo of Balkhash &mdash; Festival Edition</h3>
+              <p>
+                A 52-minute observational documentary combining remote expedition crews,
+                16mm archival film scans, and theatrical Dolby Atmos nature sound design.
+              </p>
+              <ul class="case-meta-list list-reset">
+                <li><strong>Format:</strong> 8K REDCODE RAW</li>
+                <li><strong>Deliverable:</strong> SMPTE 4K DCP</li>
+                <li><strong>Year:</strong> 2026</li>
+              </ul>
+              <button class="button open-case-btn" type="button" data-case="echo-of-balkhash">
+                View Case Details
+              </button>
+            </div>
+          </article>
+
+          <article class="case-row">
+            <div class="case-row__media">
+              <img
+                src="images/bts-slide-3.svg"
+                alt="Sci-fi short filmed against curved LED virtual production wall"
+                width="800"
+                height="450"
+                loading="lazy"
+              >
+            </div>
+            <div class="case-row__info">
+              <p class="eyebrow">Virtual Production &amp; VFX</p>
+              <h3>Orbit-9 &mdash; Sci-Fi Narrative Short</h3>
+              <p>
+                Shot inside Stage A on our curved LED wall with live camera tracking, eliminating
+                green-screen spill on reflective astronaut visors.
+              </p>
+              <ul class="case-meta-list list-reset">
+                <li><strong>Format:</strong> 8.6K X-OCN</li>
+                <li><strong>VFX Shots:</strong> 48 Multi-Pass</li>
+                <li><strong>Year:</strong> 2025</li>
+              </ul>
+              <button class="button open-case-btn" type="button" data-case="orbit-nine">
+                View Case Details
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="case-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-dialog__top">
+        <div>
+          <p id="modal-tag" class="eyebrow">Case Study</p>
+          <h2 id="modal-title">Project Title</h2>
+        </div>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Close modal window">&times;</button>
+      </div>
+
+      <p id="modal-summary"></p>
+
+      <div class="modal-specs">
+        <div class="modal-specs__row">
+          <strong>Director:</strong>
+          <span id="modal-director"></span>
+        </div>
+        <div class="modal-specs__row">
+          <strong>Camera &amp; Lenses:</strong>
+          <span id="modal-camera"></span>
+        </div>
+        <div class="modal-specs__row">
+          <strong>Post-Production:</strong>
+          <span id="modal-post"></span>
+        </div>
+        <div class="modal-specs__row">
+          <strong>Schedule:</strong>
+          <span id="modal-turnaround"></span>
+        </div>
+      </div>
+
+      <a class="button" href="booking.html">Book a Similar Production</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__columns">
+        <div class="footer-col footer-col--brand">
+          <h2>Steppe Frame Studio</h2>
+          <p>Full-cycle commercial, documentary, and narrative film production &amp; post-production studio based in Almaty.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul class="footer-links list-reset">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services Catalog</a></li>
+            <li><a href="portfolio.html">Portfolio &amp; Reel</a></li>
+            <li><a href="pricing.html">Pricing &amp; Calculator</a></li>
+            <li><a href="booking.html">Book a Shoot</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Studio Contacts</h3>
+          <ul class="footer-links list-reset">
+            <li>Al-Farabi Ave 77/8, Almaty</li>
+            <li><a href="tel:+77273554020">+7 (727) 355-40-20</a></li>
+            <li><a href="mailto:hello@steppeframe.kz">hello@steppeframe.kz</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow Our Reel</h3>
+          <ul class="footer-links footer-social list-reset">
+            <li><a href="https://vimeo.com" target="_blank" rel="noopener">Vimeo Showreels</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube Behind the Scenes</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram Backstage</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 Steppe Frame Studio. All rights reserved.</p>
+        <p>CSS 2001 Team Project &mdash; Nurasyl, Sergey, Lev, Aliya, Madi</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
