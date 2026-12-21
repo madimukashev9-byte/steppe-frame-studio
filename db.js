@@ -1,4 +1,4 @@
-// PostgreSQL connection pool (Owner: Nurasyl)
+//Reads local DB settings from .env without hardcoding credentials
 const path = require("path");
 require("dotenv").config({ path: path.join(__dirname, ".env") });
 const { Pool } = require("pg");
