@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Send your shooting schedule or post-production brief to Steppe Frame Studio in Almaty.">
+  <title>Book a Shoot — Steppe Frame Studio</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="js/common.js" defer></script>
+  <script src="js/booking.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__mark">24FPS</span>
+        <span>Steppe Frame</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul class="nav-list list-reset">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li><a class="nav-link" href="pricing.html">Pricing &amp; FAQ</a></li>
+          <li><a class="nav-link active" href="booking.html" aria-current="page">Book a Shoot</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span id="theme-text" class="theme-toggle__text">Dark mode</span>
+        </button>
+
+        <button id="burger-btn" class="burger-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Start a Production</p>
+          <h1>Book Crew Dates or Send a Post Brief</h1>
+          <p class="lead">
+            Tell us your target shoot date, crew size, and project scope. Our executive producer
+            responds with stage availability and a line-item call sheet plan within 24 hours.
+          </p>
+        </div>
+
+        <div class="booking-layout">
+          <!-- Direct executive producer contacts sidebar -->
+          <aside class="producer-card" aria-label="Direct producer contacts">
+            <p class="eyebrow">Almaty Desk</p>
+            <h2>Executive Producer</h2>
+            <p>Need an urgent camera truck or same-week grading slot? Reach our booking desk directly.</p>
+
+            <div class="producer-contacts">
+              <div class="producer-contacts__item">
+                <strong>Studio Pavilion</strong>
+                <p>Al-Farabi Ave 77/8, Pavilion B2, Almaty</p>
+              </div>
+              <div class="producer-contacts__item">
+                <strong>Booking Hotline</strong>
+                <p><a href="tel:+77273554020">+7 (727) 355-40-20</a></p>
+              </div>
+              <div class="producer-contacts__item">
+                <strong>Post-Production FTP &amp; Mail</strong>
+                <p><a href="mailto:producers@steppeframe.kz">producers@steppeframe.kz</a></p>
+              </div>
+              <div class="producer-contacts__item">
+                <strong>Stage Hours</strong>
+                <p>Mon&ndash;Sat: 08:00 &ndash; 22:00 (24/7 for booked shoots)</p>
+              </div>
+            </div>
+          </aside>
+
+          <div class="brief-form-wrap">
+            <h2>Project Brief Form</h2>
+
+            <form id="brief-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="control-label" for="client-name">Your Name or Agency *</label>
+                  <input
+                    id="client-name"
+                    class="text-input field-input"
+                    name="clientName"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="e.g. Aigerim Nurlanova"
+                    required
+                  >
+                  <p id="client-name-error" class="field-error" aria-live="polite"></p>
+                </div>
+
+                <div class="form-group">
+                  <label class="control-label" for="client-email">Work Email *</label>
+                  <input
+                    id="client-email"
+                    class="text-input field-input"
+                    name="clientEmail"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="name@mail.kz"
+                    required
+                  >
+                  <p id="client-email-error" class="field-error" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="control-label" for="shoot-date">Preferred Start Date *</label>
+                  <input
+                    id="shoot-date"
+                    class="text-input field-input"
+                    name="shootDate"
+                    type="date"
+                    required
+                  >
+                  <p id="shoot-date-error" class="field-error" aria-live="polite"></p>
+                </div>
+
+                <div class="form-group">
+                  <label class="control-label" for="crew-size">On-Set People / Crew (1&ndash;30) *</label>
+                  <input
+                    id="crew-size"
+                    class="text-input field-input"
+                    name="crewSize"
+                    type="number"
+                    min="1"
+                    max="30"
+                    placeholder="e.g. 12"
+                    required
+                  >
+                  <p id="crew-size-error" class="field-error" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="control-label" for="department">Primary Department *</label>
+                <select id="department" class="select-input field-input" name="department" required>
+                  <option value="">&mdash; Choose a service &mdash;</option>
+                  <option value="full-production">Full Commercial / Film Production</option>
+                  <option value="post-vfx">Post-Production (Editing, CGI &amp; VFX)</option>
+                  <option value="color-atmos">HDR Color Grading &amp; Dolby Atmos Mix</option>
+                  <option value="stage-rental">Stage A Cyclorama Pavilion Rental</option>
+                </select>
+                <p id="department-error" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <div class="form-group">
+                <div class="textarea-meta">
+                  <label class="control-label" for="project-notes">Project Concept &amp; Deliverables *</label>
+                  <span id="notes-counter" class="char-counter">0 / 300</span>
+                </div>
+                <textarea
+                  id="project-notes"
+                  class="textarea-input field-input"
+                  name="projectNotes"
+                  rows="4"
+                  maxlength="300"
+                  placeholder="Describe runtime, locations, camera preferences, or VFX shots (at least 15 characters)..."
+                  required
+                ></textarea>
+                <p id="project-notes-error" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <div class="form-group">
+                <label class="checkbox-row" for="agree-terms">
+                  <input id="agree-terms" class="field-input" name="agreeTerms" type="checkbox" required>
+                  <span>I confirm that our project details are accurate and agree to standard NDA &amp; booking terms *</span>
+                </label>
+                <p id="agree-terms-error" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <button id="brief-submit-btn" class="button" type="submit">Send Production Brief</button>
+
+              <div id="brief-error" class="error-box is-hidden" role="alert"></div>
+              <div id="brief-success" class="success-box is-hidden" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Almaty Campus</p>
+          <h2>Tour Our Stages &amp; Finishing Suites</h2>
+          <p class="lead">
+            Clients are welcome to attend shoots, offline cuts, and theatrical grading sessions in person.
+          </p>
+        </div>
+
+        <div class="facilities-mosaic">
+          <article class="facility-tall">
+            <img
+              class="facility-tall__img"
+              src="images/facility-stage-a.svg"
+              alt="Stage A 600 square meter white cyclorama soundstage with overhead lighting grid"
+              width="560"
+              height="320"
+              loading="lazy"
+            >
+            <div class="facility-tall__body">
+              <p class="eyebrow">Main Pavilion</p>
+              <h3>Stage A &mdash; 600 m&sup2; Soundproof Cyclorama</h3>
+              <p>
+                Drive-in truck access, 7.5-meter ceiling clearance, pre-rigged motorized Skypanel truss,
+                silent HVAC ventilation for sync dialogue, and private client green rooms.
+              </p>
+              <ul>
+                <li>120 kW dedicated three-phase studio power</li>
+                <li>14-meter curved LED Virtual Production wall option</li>
+                <li>Private makeup, wardrobe, and camera prep bays</li>
+              </ul>
+            </div>
+          </article>
+
+          <div class="facility-column">
+            <article class="facility-horizontal">
+              <img
+                class="facility-horizontal__thumb"
+                src="images/service-grading.svg"
+                alt="DaVinci Resolve HDR color grading console and reference monitor"
+                width="480"
+                height="280"
+                loading="lazy"
+              >
+              <div class="facility-horizontal__body">
+                <h3>Suite B &mdash; DaVinci HDR Theater</h3>
+                <p>
+                  4K laser cinema projection plus Sony Dual-Layer reference monitor for commercial
+                  and feature color finishing with plush client seating for 8 guests.
+                </p>
+              </div>
+            </article>
+
+            <article class="facility-horizontal">
+              <img
+                class="facility-horizontal__thumb"
+                src="images/service-sound.svg"
+                alt="Dolby Atmos studio faders and acoustic spectrum display"
+                width="480"
+                height="280"
+                loading="lazy"
+              >
+              <div class="facility-horizontal__body">
+                <h3>Suite C &mdash; Dolby Atmos &amp; ADR Stage</h3>
+                <p>
+                  Floating room-within-a-room acoustics with 7.1.4 Genelec monitoring, Foley pit
+                  surfaces, and source-connect remote voiceover link.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__columns">
+        <div class="footer-col footer-col--brand">
+          <h2>Steppe Frame Studio</h2>
+          <p>Full-cycle commercial, documentary, and narrative film production &amp; post-production studio based in Almaty.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul class="footer-links list-reset">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services Catalog</a></li>
+            <li><a href="portfolio.html">Portfolio &amp; Reel</a></li>
+            <li><a href="pricing.html">Pricing &amp; Calculator</a></li>
+            <li><a href="booking.html">Book a Shoot</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Studio Contacts</h3>
+          <ul class="footer-links list-reset">
+            <li>Al-Farabi Ave 77/8, Almaty</li>
+            <li><a href="tel:+77273554020">+7 (727) 355-40-20</a></li>
+            <li><a href="mailto:hello@steppeframe.kz">hello@steppeframe.kz</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow Our Reel</h3>
+          <ul class="footer-links footer-social list-reset">
+            <li><a href="https://vimeo.com" target="_blank" rel="noopener">Vimeo Showreels</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube Behind the Scenes</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram Backstage</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 Steppe Frame Studio. All rights reserved.</p>
+        <p>CSS 2001 Team Project &mdash; Nurasyl, Sergey, Lev, Aliya, Madi</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
