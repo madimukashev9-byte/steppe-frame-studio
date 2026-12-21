@@ -1,4 +1,5 @@
 -- Steppe Frame Studio — Initial Database Seed (Owner: Sergey)
+-- Resets IDs and inserts initial production, post-production, and sound packages
 -- Populates 10 real studio services and 3 sample client bookings
 
 TRUNCATE TABLE bookings, services RESTART IDENTITY;
