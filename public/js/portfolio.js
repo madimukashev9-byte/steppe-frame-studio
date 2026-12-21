@@ -1,3 +1,4 @@
+// Portfolio page: looping BTS cinema slider and accessible case-study modal
 const btsSlides = [
   {
     src: "images/bts-slide-1.svg",
