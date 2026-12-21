@@ -1,3 +1,4 @@
+// Connects admin dashboard to GET /api/bookings, POST /api/services, and DELETE /api/services/:id
 // Producer Admin Panel: view bookings, add service cards, delete service cards (Owner: Aliya)
 function formatAdminPrice(amount) {
   return `${Number(amount).toLocaleString("ru-RU")} ₸`;
